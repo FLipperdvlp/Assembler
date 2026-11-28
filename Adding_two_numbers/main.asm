@@ -4,13 +4,24 @@
 .code
 main proc
 
-    mov al, 1
+    mov al, 5
     mov bl, 2
+    mov cl, al
+
     add al, bl
+    sub cl, bl
 
-    add al, 30h
     mov dl, al
+    add dl, 30h
+    mov ah, 02h
+    int 21h
 
+    mov dl, ' '
+    mov ah, 02h
+    int 21h
+
+    mov dl, cl
+    add dl, 30h
     mov ah, 02h
     int 21h
 
