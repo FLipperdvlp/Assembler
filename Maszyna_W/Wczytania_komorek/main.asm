@@ -1,0 +1,9 @@
+LOAD A
+ADD B
+STORE C
+
+A: RST A 5
+B: RST B 3
+C: RST C 0
+
+STOP
