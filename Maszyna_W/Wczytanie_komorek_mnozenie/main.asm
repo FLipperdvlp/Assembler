@@ -1,6 +1,7 @@
+pentla:
 LOAD A 
 
-pentla: JZ koniec
+JZ koniec
 
 LOAD C
 ADD B
@@ -12,7 +13,8 @@ STORE A
 
 JMP pentla
 
-koniec: LOAD C
+koniec: 
+LOAD C
 STOP
 
 
